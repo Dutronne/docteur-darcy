@@ -1,7 +1,27 @@
 {
-  "version": 1796221050,
-  "created_unix": 1796221050,
+  "version": 1796253369,
+  "created_unix": 1796253369,
   "files": [
+    {
+      "name": "hashes/feed-amit.hdb",
+      "sha256": "5b39bf7a9c07e30b5ff2436ea41557f5ecc549040f73f37a8343a24650b59d78",
+      "size": 260820
+    },
+    {
+      "name": "hashes/feed-amit.hsb",
+      "sha256": "919a5a288bcc33046f192894e6779d0804315b82dab4d398a50c107581fff362",
+      "size": 7661180
+    },
+    {
+      "name": "hashes/feed-eset.hdb",
+      "sha256": "56a5066043a041540cd8a585f2a05da795e106b1dbb585e47b972e5e38caa28f",
+      "size": 314113
+    },
+    {
+      "name": "hashes/feed-eset.hsb",
+      "sha256": "a98ff5a2d66647a33d504bf279f9f2b2edd46d76ef3be81bce48e8c8693ddf39",
+      "size": 512213
+    },
     {
       "name": "hashes/feed-signature-base.hdb",
       "sha256": "166c4c93f31b4e9cc947fb58e38bd76486ace5a72f19028bbb2a6152dbf0a7e4",
@@ -11,6 +31,41 @@
       "name": "hashes/feed-signature-base.hsb",
       "sha256": "c9e4c292548ca90098912bee68c02a115d25b8134a51339d3d2bba681c573a0e",
       "size": 154901
+    },
+    {
+      "name": "hashes/feed-talos.hdb",
+      "sha256": "a3cb18e8cbd37d4da2b2eabc9bdba1ef4f90866e08285ecd1bb86dcd1d99eecf",
+      "size": 1572
+    },
+    {
+      "name": "hashes/feed-talos.hsb",
+      "sha256": "0df93c42aa61059e18d411b7ea9bdd03ff3b94064a08a2ba6cd33ae4a4c48012",
+      "size": 724822
+    },
+    {
+      "name": "yara/feed-atr.yar",
+      "sha256": "8d009d9145ab5ea59a745bb076d59d723fb92285818664f2830abc07df836ffc",
+      "size": 321450
+    },
+    {
+      "name": "yara/feed-bart.yar",
+      "sha256": "ea4bf5bf1ec63030091fc1ddf90cd0ae37a9097c1e9afed7f0ac99c707f41f66",
+      "size": 165415
+    },
+    {
+      "name": "yara/feed-eset.yar",
+      "sha256": "132fe5815534dba5ec851eeeb07ac43442d0042ad5aed6c7c0826ea11f6870cf",
+      "size": 147759
+    },
+    {
+      "name": "yara/feed-mandiant.yar",
+      "sha256": "b0455fcc13dc15b019d7d3ec319bffeee83c4be3282616586012f1db1814aa40",
+      "size": 193739
+    },
+    {
+      "name": "yara/feed-rl.yar",
+      "sha256": "4b7fb575019bfe57cd4b63f5be0088fd51bb23574244801280b5f733d7e57a4e",
+      "size": 2739973
     }
   ]
 }

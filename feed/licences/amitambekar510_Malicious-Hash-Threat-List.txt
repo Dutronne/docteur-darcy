@@ -1,0 +1,4 @@
+Source : https://github.com/amitambekar510/Malicious-Hash-Threat-List
+Auteur : Amit Ambekar
+Licence annoncee dans le depot : MIT (aucun fichier de licence fourni)
+Etat repris : derniere mise a jour du 2026-10-05. SHA-1 non repris.
