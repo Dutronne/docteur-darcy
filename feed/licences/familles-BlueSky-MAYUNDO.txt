@@ -1,0 +1,2 @@
+BlueSky : empreintes publiees par Unit 42 (https://unit42.paloaltonetworks.com/bluesky-ransomware/), faits cites avec leur source.
+MAYUNDO : empreintes relevees dans un rapport non confirme par un editeur : https://github.com/Jacked-cpu/MAYUNDO

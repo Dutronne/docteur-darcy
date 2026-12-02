@@ -1,6 +1,6 @@
 {
-  "version": 1796253369,
-  "created_unix": 1796253369,
+  "version": 1796254310,
+  "created_unix": 1796254310,
   "files": [
     {
       "name": "hashes/feed-amit.hdb",
@@ -21,6 +21,16 @@
       "name": "hashes/feed-eset.hsb",
       "sha256": "a98ff5a2d66647a33d504bf279f9f2b2edd46d76ef3be81bce48e8c8693ddf39",
       "size": 512213
+    },
+    {
+      "name": "hashes/feed-familles.hdb",
+      "sha256": "90b648a42d1dfafb555d8cb12f1a0e99532334a8e18cd3dbd5688403f7bf7a10",
+      "size": 48
+    },
+    {
+      "name": "hashes/feed-familles.hsb",
+      "sha256": "98bfc5c770ceb0e6ed263bb0ff3e1c41705a3c30076c00f29878fbde1ee72ef0",
+      "size": 1991
     },
     {
       "name": "hashes/feed-signature-base.hdb",
@@ -51,6 +61,11 @@
       "name": "yara/feed-bart.yar",
       "sha256": "ea4bf5bf1ec63030091fc1ddf90cd0ae37a9097c1e9afed7f0ac99c707f41f66",
       "size": 165415
+    },
+    {
+      "name": "yara/feed-darcy.yar",
+      "sha256": "44a3aa03fd0f051af756223675af976ae59319aa518f9babaccf8177dfa1c537",
+      "size": 427
     },
     {
       "name": "yara/feed-eset.yar",
